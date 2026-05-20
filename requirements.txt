@@ -1,0 +1,5 @@
+requests==2.32.3
+beautifulsoup4==4.12.3
+schedule==1.2.2
+pytz==2024.1
+python-dotenv==1.0.1
